@@ -74,7 +74,7 @@ def get_answer(question, context, chat_history=None):
         model="qwen/qwen3.8-27b",
         messages=messages,
         temperature=0.3,
-        max_tokens=1024
+        max_tokens=512
     )
 
     return response.choices[0].message.content
