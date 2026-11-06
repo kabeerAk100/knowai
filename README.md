@@ -26,7 +26,7 @@ Upload any PDF document and ask questions about it — KnowAI will find the rele
 | Text Chunking | [LangChain Text Splitters](https://python.langchain.com/) |
 | Embeddings | [Sentence-Transformers](https://www.sbert.net/) (all-MiniLM-L6-v2) |
 | Vector Search | [FAISS](https://github.com/facebookresearch/faiss) |
-| LLM | [Groq](https://groq.com/) (Llama 3.3 70B) |
+| LLM | [Groq](https://groq.com/) (Qwen 3.8 27B) |
 | Hosting | [Streamlit Community Cloud](https://streamlit.io/cloud) |
 
 ## 🚀 Quick Start
