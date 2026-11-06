@@ -40,7 +40,7 @@ Upload any PDF document and ask questions about it — KnowAI will find the rele
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/knowai.git
+git clone https://github.com/kabeerAk100/knowai.git
 cd knowai
 
 # Create virtual environment
