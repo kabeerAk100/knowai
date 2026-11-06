@@ -77,51 +77,49 @@ while True:
     )
 
     context = ""
-sources = []
+    sources = []
 
-for result_index in results[0]:
-    if result_index != -1:
-        context += chunks[result_index] + "\n"
-        sources.append(result_index)
+    for result_index in results[0]:
+        if result_index != -1:
+            context += chunks[result_index] + "\n"
+            sources.append(result_index)
 
     # 9. Send the question and context to Groq
     response = client.chat.completions.create(
-        model="openai/gpt-oss-120b",
-        
-messages=[
-    {
-        "role": "system",
-        "content": (
-            "Answer using the provided PDF context. "
-            "If the answer is not in the context, "
-            "say you could not find it in the PDF."
-        )
-    },
-    *chat_history,
-    {
-        "role": "user",
-        "content": f"""
+        model="llama-3.3-70b-versatile",
+        messages=[
+            {
+                "role": "system",
+                "content": (
+                    "Answer using the provided PDF context. "
+                    "If the answer is not in the context, "
+                    "say you could not find it in the PDF."
+                )
+            },
+            *chat_history,
+            {
+                "role": "user",
+                "content": f"""
         PDF context:
         {context}
 
         Question:
         {question}
         """
-    }
-]
+            }
+        ]
     )
 
-   
     # 10. Display the final answer
     answer = response.choices[0].message.content
 
     print("\nAI Answer:")
     print(answer)
-    
+
     print("\nSources used:")
 
-for source in sources:
-    print(f"- PDF chunk {source}")
+    for source in sources:
+        print(f"- PDF chunk {source}")
 
     # 11. Save the user's question
     chat_history.append({

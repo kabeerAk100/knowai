@@ -1,7 +1,8 @@
+streamlit>=1.40.0
 numpy
 faiss-cpu
 pypdf
 sentence-transformers
 openai
 python-dotenv
-psutil
+langchain-text-splitters
