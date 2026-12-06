@@ -8,6 +8,8 @@ Upload any PDF document and ask questions about it — KnowAI will find the rele
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.40+-FF4B4B?logo=streamlit)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+**🚀 Live Demo:** [knowai-with-k.streamlit.app](https://knowai-with-k.streamlit.app/)
+
 ## ✨ Features
 
 - 📄 **Upload any PDF** — drag and drop your document
